@@ -1,0 +1,14 @@
+D:\Helper\Mini Fitness Tracker\f\f\bin\Debug\net8.0\f.exe
+D:\Helper\Mini Fitness Tracker\f\f\bin\Debug\net8.0\f.deps.json
+D:\Helper\Mini Fitness Tracker\f\f\bin\Debug\net8.0\f.runtimeconfig.json
+D:\Helper\Mini Fitness Tracker\f\f\bin\Debug\net8.0\f.dll
+D:\Helper\Mini Fitness Tracker\f\f\bin\Debug\net8.0\f.pdb
+D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\f.GeneratedMSBuildEditorConfig.editorconfig
+D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\f.AssemblyInfoInputs.cache
+D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\f.AssemblyInfo.cs
+D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\f.csproj.CoreCompileInputs.cache
+D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\f.dll
+D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\refint\f.dll
+D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\f.pdb
+D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\f.genruntimeconfig.cache
+D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\ref\f.dll
