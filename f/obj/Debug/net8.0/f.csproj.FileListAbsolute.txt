@@ -12,3 +12,4 @@ D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\refint\f.dll
 D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\f.pdb
 D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\f.genruntimeconfig.cache
 D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\ref\f.dll
+D:\Helper\Mini Fitness Tracker\f\f\obj\Debug\net8.0\f.sourcelink.json

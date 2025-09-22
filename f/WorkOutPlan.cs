@@ -92,7 +92,7 @@ namespace Mini_Fitness_tracker
         //******************************************************************************************************
         public static void Remove_exercises(int index, List<User> users, List<Exercise> exercises)      // removing exercises from the workout plan of a user
         {
-            WorkOutPlan workOutPlan = new WorkOutPlan();
+            //WorkOutPlan workOutPlan = new WorkOutPlan();
             Console.Write("Enter the number of the exercise you want to remove: ");
             string test = Console.ReadLine();
             int num;
@@ -107,8 +107,8 @@ namespace Mini_Fitness_tracker
             {
                 if (users[index].days[i].date == users[index].workOutPlans[num - 1].date)
                 {
-                    users[index].days[i].minutes -= workOutPlan.time;
-                    users[index].days[i].calories -= workOutPlan.time * exercises[num - 1].CaloriesBurnedPerMin;
+                    users[index].days[i].minutes -= users[index].workOutPlans[num-1].time;
+                    users[index].days[i].calories -= users[index].workOutPlans[num - 1].calories;
                     if (users[index].days[i].calories == 0)
                     {
                         users[index].days.Remove(users[index].days[i]);
